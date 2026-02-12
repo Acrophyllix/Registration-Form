@@ -1,0 +1,64 @@
+body {
+    background-color: #5865f2;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.discord-card {
+    background-color: #313338;
+    width: 100%;
+    max-width: 520px;
+    padding: 30px;
+    border-radius: 8px;
+    color: #ffffff;
+}
+
+h4 {
+    font-weight: 600;
+}
+
+.discord-input {
+    background-color: #67708c;
+    border: 1px solid #1e1f22;
+    color: #ffffff;
+}
+
+.discord-input:focus {
+    background-color: #545866;
+    color: #ffffff;
+    border-color: #5865f2;
+    box-shadow: none;
+}
+
+.discord-btn {
+    background-color: #5865f2;
+    border: none;
+    height: 45px;
+    font-weight: 500;
+}
+
+.discord-btn:hover {
+    background-color: #4752c4;
+}
+
+.form-check-label {
+    font-size: 0.85rem;
+    color: #b5bac1;
+}
+
+.error-text {
+    display: none;
+    font-size: 0.75rem;
+    color: #ff6b6b;
+}
+
+.small-text {
+    font-size: 0.85rem;
+    color: #b5bac1;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #bfbfbf;   /* light gray */
+  opacity: 1;       /* override browser fade */
+}
+
